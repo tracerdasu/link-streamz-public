@@ -8,16 +8,6 @@
     "apkUrl": "https://pub-ffee94ef9eb14952a9ce3c7c192c8c39.r2.dev/app-release.apk",
     "message": "Update to continue using the app"
   },
-  "messages": [
-    {
-      "id": 1795915579348,
-      "title": "Arsenal Vs Man City",
-      "body": "Streaming live at exactly 7:30 pm\n\nDon't miss!",
-      "style": "info",
-      "frequency": "always",
-      "active": true
-    }
-  ],
   "sports": [
     "Football",
     "Basketball",
