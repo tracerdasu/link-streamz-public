@@ -382,7 +382,7 @@
       "home": "TS",
       "away": "TS2",
       "status": "live",
-      "minute": "0",
+      "minute": 0,
       "servers": [
         {
           "name": "Server 1",
@@ -424,7 +424,21 @@
       "away": "MC",
       "status": "upcoming",
       "kickoff": "2026-11-29T16:30:00.000Z",
-      "servers": []
+      "servers": [
+        {
+          "name": "Server 1",
+          "url": "https://12.ftlly.com:443/usanetwork/mono.m3u8?token=08056d46f23fb19c793d4b4178bfc73b80efa700-b2-1795985362-1795967362",
+          "quality": "SD",
+          "status": "stable",
+          "recommended": true,
+          "useProxy": false,
+          "delaySeconds": null,
+          "headers": {
+            "Referer": "https://tvf90.com",
+            "Origin": "https://tvf90.com"
+          }
+        }
+      ]
     }
   ],
   "highlights": [
