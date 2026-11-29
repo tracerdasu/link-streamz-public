@@ -427,6 +427,19 @@
             "Referer": "https://tvf90.com",
             "Origin": "https://tvf90.com"
           }
+        },
+        {
+          "name": "Server 2",
+          "url": "https://8.ftlly.com:443/telemundo/mono.m3u8?token=95bf3361ece96c6fd8f6d8078ec6a58a13278018-8f-1795986112-1795968112",
+          "quality": "SD",
+          "status": "stable",
+          "recommended": false,
+          "useProxy": false,
+          "delaySeconds": null,
+          "headers": {
+            "Referer": "https://tvf90.com",
+            "Origin": "https://tvf90.com"
+          }
         }
       ]
     }
