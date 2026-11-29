@@ -10,9 +10,9 @@
   },
   "messages": [
     {
-      "id": 1795727127300,
-      "title": "Mobland Season 2",
-      "body": "Episodes 7-10 now added! \n\nEnjoy the streaming",
+      "id": 1795915579348,
+      "title": "Arsenal Vs Man City",
+      "body": "Streaming live at exactly 7:30 pm\n\nDon't miss!",
       "style": "info",
       "frequency": "always",
       "active": true
@@ -136,7 +136,7 @@
     {
       "code": "ARS",
       "name": "Arsenal",
-      "badge": "data:image/png;base64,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"
+      "badge": "https://storage.lsmedia1.com/images/team/high/enet/9825.png"
     },
     {
       "code": "CHL",
@@ -266,7 +266,7 @@
     {
       "code": "MC",
       "name": "Man City",
-      "badge": "https://assets.football-logos.cc/logos/england/512x512/manchester-city.ef1fe757.png"
+      "badge": "https://storage.lsmedia1.com/images/team/high/enet/8456.png"
     },
     {
       "code": "LPJ",
@@ -382,7 +382,7 @@
       "home": "TS",
       "away": "TS2",
       "status": "live",
-      "minute": 0,
+      "minute": "0",
       "servers": [
         {
           "name": "Server 1",
@@ -414,6 +414,16 @@
       "away": "MNCU",
       "status": "upcoming",
       "kickoff": "2026-12-20T16:30:00.000Z",
+      "servers": []
+    },
+    {
+      "id": 1795915526554,
+      "league": "Premier League",
+      "sport": "Football",
+      "home": "ARS",
+      "away": "MC",
+      "status": "upcoming",
+      "kickoff": "2026-11-29T16:30:00.000Z",
       "servers": []
     }
   ],
@@ -1021,85 +1031,6 @@
         {
           "name": "Server 1",
           "url": "https://dns.vjstream.nerd.ug/movies/To%20All%20The%20Boys%20That%20I've%20Loved%20Before%202/To%20All%20The%20Boys%20That%20I've%20Loved%20Before%202.mp4",
-          "quality": "HD",
-          "status": "stable",
-          "recommended": true,
-          "useProxy": false,
-          "delaySeconds": null,
-          "headers": {}
-        }
-      ]
-    },
-    {
-      "id": 1795828768386,
-      "title": "Testing Bucket Flow",
-      "genre": "",
-      "year": 2026,
-      "vj": null,
-      "translated": false,
-      "thumb": "",
-      "duration": "",
-      "videoUrl": "https://s3.fsn.net/default/My%20Movie.mp4",
-      "servers": [
-        {
-          "name": "Bucket",
-          "url": "https://s3.fsn.net/default/My%20Movie.mp4",
-          "quality": "HD",
-          "status": "stable",
-          "recommended": true,
-          "useProxy": false,
-          "delaySeconds": null,
-          "headers": {}
-        }
-      ]
-    },
-    {
-      "id": 1795828778174,
-      "title": "Test Movie",
-      "genre": "ACTION",
-      "year": 2026,
-      "vj": null,
-      "translated": false,
-      "thumb": "https://a.ltrbxd.com/resized/film-poster/1/5/5/0/1/9/0/1550190-test-2026-0-230-0-345-crop.jpg?v=4cac475746",
-      "timeLimited": {
-        "startAt": "2026-11-28T04:30:00+03:00",
-        "durationHours": 24,
-        "allowDownload": true
-      },
-      "duration": "1:00:00",
-      "videoUrl": "https://s3.fsn.net/default/My%20Movie.mp4",
-      "servers": [
-        {
-          "name": "Bucket",
-          "url": "https://s3.fsn.net/default/My%20Movie.mp4",
-          "quality": "HD",
-          "status": "stable",
-          "recommended": true,
-          "useProxy": false,
-          "delaySeconds": null,
-          "headers": {}
-        }
-      ]
-    },
-    {
-      "id": 1795906350232,
-      "title": "Test Bucket",
-      "genre": "ACTION",
-      "year": 2026,
-      "vj": "VJ Emmy",
-      "translated": true,
-      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_XmZELtN67xPr_bGYwK6VyERBoHz3B5oc23NKRw8qPw&s=10",
-      "timeLimited": {
-        "startAt": "2026-11-29T01:55:00+03:00",
-        "durationHours": 72,
-        "allowDownload": true
-      },
-      "duration": "1:00:00",
-      "videoUrl": "https://links-signer.crossplatformlinks.workers.dev/v/My%20Movie.mp4",
-      "servers": [
-        {
-          "name": "Bucket",
-          "url": "https://links-signer.crossplatformlinks.workers.dev/v/My%20Movie.mp4",
           "quality": "HD",
           "status": "stable",
           "recommended": true,
