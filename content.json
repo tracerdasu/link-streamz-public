@@ -446,6 +446,25 @@
           "headers": {}
         }
       ]
+    },
+    {
+      "id": 1795997634856,
+      "title": "Match highlights",
+      "home": "ARS",
+      "away": "MC",
+      "length": "00:01",
+      "servers": [
+        {
+          "name": "Server 1",
+          "url": "https://s3.us-east-1.wasabisys.com/media.sportits.com/users/BWJxboqNegwO/KUd5CkN6tFy4sBs_1795982219.mp4",
+          "quality": "SD",
+          "status": "stable",
+          "recommended": true,
+          "useProxy": false,
+          "delaySeconds": null,
+          "headers": {}
+        }
+      ]
     }
   ],
   "movies": [
