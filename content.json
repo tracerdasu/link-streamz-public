@@ -372,6 +372,11 @@
       "code": "SPCH",
       "name": "Sporting CP",
       "badge": "https://storage.lsmedia1.com/images/team/high/enet/9768.png"
+    },
+    {
+      "code": "BTF",
+      "name": "Brentford",
+      "badge": "https://storage.lsmedia1.com/images/team/high/enet/9937.png"
     }
   ],
   "events": [
@@ -422,6 +427,16 @@
       "sport": "Football",
       "home": "NUT",
       "away": "MNCU",
+      "status": "upcoming",
+      "kickoff": "2026-12-02T20:15:00.000Z",
+      "servers": []
+    },
+    {
+      "id": 1796046684332,
+      "league": "Premier League",
+      "sport": "Football",
+      "home": "BTF",
+      "away": "ARS",
       "status": "upcoming",
       "kickoff": "2026-12-02T20:15:00.000Z",
       "servers": []
