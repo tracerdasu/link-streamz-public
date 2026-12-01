@@ -488,6 +488,16 @@
           "useProxy": false,
           "delaySeconds": null,
           "headers": {}
+        },
+        {
+          "name": "Server 2",
+          "url": "https://s3.us-east-1.wasabisys.com/media.sportits.com/users/BWJxboqNegwO/2SpjazgaPxVuMpl_1795912269.mp4",
+          "quality": "SD",
+          "status": "stable",
+          "recommended": false,
+          "useProxy": false,
+          "delaySeconds": null,
+          "headers": {}
         }
       ]
     }
