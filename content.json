@@ -4,7 +4,7 @@
   },
   "appUpdate": {
     "enabled": true,
-    "minVersion": "3.3.0",
+    "minVersion": "3.6.5",
     "apkUrl": "https://pub-ffee94ef9eb14952a9ce3c7c192c8c39.r2.dev/app-release.apk",
     "message": "Update to continue using the app"
   },
