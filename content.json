@@ -444,40 +444,13 @@
   ],
   "highlights": [
     {
-      "id": 1794805422359,
-      "title": "Sample Highlights ",
-      "home": "ARS",
-      "away": "LT",
-      "length": "01:00",
-      "servers": [
-        {
-          "name": "Server 2",
-          "url": "https://pub-ffee94ef9eb14952a9ce3c7c192c8c39.r2.dev/Arsenal_Road_To_Glory.mp4",
-          "quality": "SD",
-          "status": "stable",
-          "recommended": false,
-          "useProxy": false,
-          "delaySeconds": null,
-          "headers": {}
-        },
-        {
-          "name": "Server 3",
-          "url": "https://pub-ffee94ef9eb14952a9ce3c7c192c8c39.r2.dev/youtube-merged/link-streamz-a1d1d5b7e54843b9b52e6df442c45df9.mp4",
-          "quality": "SD",
-          "status": "stable",
-          "recommended": false,
-          "useProxy": false,
-          "delaySeconds": null,
-          "headers": {}
-        }
-      ]
-    },
-    {
       "id": 1795997634856,
       "title": "Match highlights",
       "home": "ARS",
       "away": "MC",
       "length": "00:01",
+      "playedAt": "2026-11-29",
+      "season": "2026/2027",
       "servers": [
         {
           "name": "Server 1",
