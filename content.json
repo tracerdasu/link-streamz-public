@@ -440,6 +440,16 @@
       "status": "upcoming",
       "kickoff": "2026-12-02T19:30:00.000Z",
       "servers": []
+    },
+    {
+      "id": 1796087767043,
+      "league": "Asian Games",
+      "sport": "Baseball",
+      "home": "ASR",
+      "away": "BCN",
+      "status": "upcoming",
+      "kickoff": "2026-12-01T12:20:00.000Z",
+      "servers": []
     }
   ],
   "highlights": [
