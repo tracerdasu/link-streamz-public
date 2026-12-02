@@ -377,6 +377,11 @@
       "code": "BTF",
       "name": "Brentford",
       "badge": "https://storage.lsmedia1.com/images/team/high/enet/9937.png"
+    },
+    {
+      "code": "SGV",
+      "name": "Sunderland",
+      "badge": "https://storage.lsmedia1.com/images/team/high/enet/8472.png"
     }
   ],
   "events": [
@@ -479,6 +484,33 @@
           "headers": {
             "Referer": "https://www.camel1.tv",
             "Origin": "https://www.camel1.tv"
+          }
+        }
+      ]
+    },
+    {
+      "id": 1796244748602,
+      "league": "Premier League",
+      "sport": "Football",
+      "home": "LPJ",
+      "away": "SGV",
+      "status": "live",
+      "minute": 0,
+      "kickoff": "2026-12-02T18:30:00.000Z",
+      "addedFirst": 5,
+      "addedSecond": 10,
+      "servers": [
+        {
+          "name": "Server 1",
+          "url": "https://14.ftlly.com:443/usanetwork/mono.m3u8?token=ed0c679e457b8d65ed006ec719b9730df8929000-b-1796253248-1796235248",
+          "quality": "SD",
+          "status": "stable",
+          "recommended": true,
+          "useProxy": false,
+          "delaySeconds": null,
+          "headers": {
+            "Referer": "https://tvf90.com",
+            "Origin": "https://tvf90.com"
           }
         }
       ]
