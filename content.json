@@ -1196,6 +1196,62 @@
           "headers": {}
         }
       ]
+    },
+    {
+      "id": 1796179994790,
+      "title": "The Devil Wears Prada",
+      "genre": "ACTION",
+      "year": 2026,
+      "vj": "VJ Ulio",
+      "translated": true,
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHgYGoJdCC_vKqa1RmwRwZOBwtFhCzFcFTCZTcliLaQMyHhu5vHeQARS7_&s=10",
+      "timeLimited": {
+        "startAt": "2026-12-02T06:00:00+03:00",
+        "durationHours": 168,
+        "allowDownload": true
+      },
+      "duration": "1:00:00",
+      "videoUrl": "https://dns.vjstream.nerd.ug/movies/The%20Devil%20Wears%20Prada/The%20Devil%20Wears%20Prada.mp4",
+      "servers": [
+        {
+          "name": "Server 1",
+          "url": "https://dns.vjstream.nerd.ug/movies/The%20Devil%20Wears%20Prada/The%20Devil%20Wears%20Prada.mp4",
+          "quality": "HD",
+          "status": "stable",
+          "recommended": true,
+          "useProxy": false,
+          "delaySeconds": null,
+          "headers": {}
+        }
+      ]
+    },
+    {
+      "id": 1796180199097,
+      "title": "The Devil Wears Prada 2",
+      "genre": "ACTION",
+      "year": 2026,
+      "vj": "VJ Ulio",
+      "translated": true,
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHgYGoJdCC_vKqa1RmwRwZOBwtFhCzFcFTCZTcliLaQMyHhu5vHeQARS7_&s=10",
+      "timeLimited": {
+        "startAt": "2026-12-02T06:00:00+03:00",
+        "durationHours": 168,
+        "allowDownload": true
+      },
+      "duration": "1:00:00",
+      "videoUrl": "https://dns.vjstream.nerd.ug/movies/The%20Devil%20Wears%20Prada%202/The%20Devil%20Wears%20Prada%202.mp4",
+      "servers": [
+        {
+          "name": "Server 1",
+          "url": "https://dns.vjstream.nerd.ug/movies/The%20Devil%20Wears%20Prada%202/The%20Devil%20Wears%20Prada%202.mp4",
+          "quality": "HD",
+          "status": "stable",
+          "recommended": true,
+          "useProxy": false,
+          "delaySeconds": null,
+          "headers": {}
+        }
+      ]
     }
   ],
   "series": [
