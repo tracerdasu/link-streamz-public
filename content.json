@@ -419,7 +419,21 @@
       "away": "MNCU",
       "status": "upcoming",
       "kickoff": "2026-12-02T20:15:00.000Z",
-      "servers": []
+      "servers": [
+        {
+          "name": "Server 1",
+          "url": "https://liveplay1.camel4.live/live/27551_12568348_k82rekhgd4o0rep_md.m3u8?txSecret=3be7b55506764ff60fac10cd1d2ac2da&txTime=6B107EF4&lat=9000&auth=792c3da4310f30f7b5f1520d8a19bb5e",
+          "quality": "SD",
+          "status": "stable",
+          "recommended": true,
+          "useProxy": false,
+          "delaySeconds": null,
+          "headers": {
+            "Referer": "https://www.camel1.tv",
+            "Origin": "https://www.camel1.tv"
+          }
+        }
+      ]
     },
     {
       "id": 1796046684332,
@@ -429,7 +443,21 @@
       "away": "ARS",
       "status": "upcoming",
       "kickoff": "2026-12-02T20:15:00.000Z",
-      "servers": []
+      "servers": [
+        {
+          "name": "Server 1",
+          "url": "https://liveplay1.camel4.live/live/27551_12568347_2y8m4zh5d9gyql0_md.m3u8?txSecret=3c24aecc02274a238ffd919fd46dc7d4&txTime=6B107F2D&lat=9000&auth=792c3da4310f30f7b5f1520d8a19bb5e",
+          "quality": "SD",
+          "status": "stable",
+          "recommended": true,
+          "useProxy": false,
+          "delaySeconds": null,
+          "headers": {
+            "Referer": "https://www.camel1.tv",
+            "Origin": "https://www.camel1.tv"
+          }
+        }
+      ]
     },
     {
       "id": 1796046791872,
