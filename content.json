@@ -428,7 +428,34 @@
       "away": "LPJ",
       "status": "upcoming",
       "kickoff": "2026-12-05T12:30:00.000Z",
-      "servers": []
+      "servers": [
+        {
+          "name": "Server 1",
+          "url": "https://liveplay1.camel4.live/live/hd-en-6MwdqQiJ8fPP6ewXRy_md.m3u8?txSecret=1be971a2c70e57e159737613d89994c7&txTime=6B1408BC&lat=9000&auth=792c3da4310f30f7b5f1520d8a19bb5e",
+          "quality": "SD",
+          "status": "stable",
+          "recommended": true,
+          "useProxy": false,
+          "delaySeconds": null,
+          "headers": {
+            "Referer": "https://www.camel1.tv",
+            "Origin": "https://www.camel1.tv"
+          }
+        },
+        {
+          "name": "Server 2",
+          "url": "https://14.ftlly.com:443/espn/mono.m3u8?token=eb85248d30a20d1d7888c8a89947beadc8a0f9a3-d5-1796491546-1796473546",
+          "quality": "SD",
+          "status": "stable",
+          "recommended": false,
+          "useProxy": false,
+          "delaySeconds": null,
+          "headers": {
+            "Referer": "https://tvf90.com",
+            "Origin": "https://tvf90.com"
+          }
+        }
+      ]
     },
     {
       "id": 1796448453623,
