@@ -509,6 +509,27 @@
           "headers": {}
         }
       ]
+    },
+    {
+      "id": 1796525323428,
+      "title": "Full match highlights",
+      "home": "BTF",
+      "away": "MC",
+      "length": "00:03",
+      "playedAt": "2026-12-05",
+      "season": "2026/27",
+      "servers": [
+        {
+          "name": "Server 1",
+          "url": "https://s3.us-east-1.wasabisys.com/media.sportits.com/users/BWJxboqNegwO/JB7sPrJvjE7aPE8_1796516915.mp4",
+          "quality": "SD",
+          "status": "stable",
+          "recommended": true,
+          "useProxy": false,
+          "delaySeconds": null,
+          "headers": {}
+        }
+      ]
     }
   ],
   "movies": [
