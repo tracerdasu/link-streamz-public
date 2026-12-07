@@ -280,7 +280,7 @@
     {
       "code": "BCN",
       "name": "Barcelona",
-      "badge": "https://www.footylogos.com/dls/logo/rgba-v1/fc-barcelona-atletic.png"
+      "badge": "https://storage.lsmedia1.com/images/team/high/enet/8634.png"
     },
     {
       "code": "RMD",
@@ -421,131 +421,17 @@
       ]
     },
     {
-      "id": 1796448316429,
-      "league": "English Premier League",
+      "id": 1796673433799,
+      "league": "UEFA Champions League",
       "sport": "Football",
-      "home": "CHL",
-      "away": "LPJ",
+      "home": "BCN",
+      "away": "MC",
       "status": "upcoming",
-      "kickoff": "2026-12-05T12:30:00.000Z",
-      "servers": [
-        {
-          "name": "Server 1",
-          "url": "https://liveplay1.camel4.live/live/hd-en-6MwdqQiJ8fPP6ewXRy_md.m3u8?txSecret=1be971a2c70e57e159737613d89994c7&txTime=6B1408BC&lat=9000&auth=792c3da4310f30f7b5f1520d8a19bb5e",
-          "quality": "SD",
-          "status": "stable",
-          "recommended": true,
-          "useProxy": false,
-          "delaySeconds": null,
-          "headers": {
-            "Referer": "https://www.camel1.tv",
-            "Origin": "https://www.camel1.tv"
-          }
-        },
-        {
-          "name": "Server 2",
-          "url": "https://14.ftlly.com:443/espn/mono.m3u8?token=eb85248d30a20d1d7888c8a89947beadc8a0f9a3-d5-1796491546-1796473546",
-          "quality": "SD",
-          "status": "stable",
-          "recommended": false,
-          "useProxy": false,
-          "delaySeconds": null,
-          "headers": {
-            "Referer": "https://tvf90.com",
-            "Origin": "https://tvf90.com"
-          }
-        }
-      ]
-    },
-    {
-      "id": 1796448453623,
-      "league": "English Premier League",
-      "sport": "Football",
-      "home": "MNCU",
-      "away": "CCB",
-      "status": "upcoming",
-      "kickoff": "2026-12-05T15:00:00.000Z",
+      "kickoff": "2026-12-08T20:00:00.000Z",
       "servers": []
-    },
-    {
-      "id": 1796508595365,
-      "league": "English Premier League",
-      "sport": "Football",
-      "home": "TNM",
-      "away": "ARS",
-      "status": "upcoming",
-      "kickoff": "2026-12-06T16:30:00.000Z",
-      "servers": [
-        {
-          "name": "Server 1",
-          "url": "https://7.ftlly.com:443/usanetwork/mono.m3u8?token=369cc9024fb7e9643737d2ac6b8c3df4e2a9f5f6-0-1796591558-1796573558",
-          "quality": "SD",
-          "status": "stable",
-          "recommended": true,
-          "useProxy": false,
-          "delaySeconds": null,
-          "headers": {
-            "Referer": "https://tvf90.com",
-            "Origin": "https://tvf90.com"
-          }
-        }
-      ]
     }
   ],
-  "highlights": [
-    {
-      "id": 1795997634856,
-      "title": "Match highlights",
-      "home": "ARS",
-      "away": "MC",
-      "length": "00:01",
-      "playedAt": "2026-11-29",
-      "season": "2026/2027",
-      "servers": [
-        {
-          "name": "Server 1",
-          "url": "https://s3.us-east-1.wasabisys.com/media.sportits.com/users/BWJxboqNegwO/KUd5CkN6tFy4sBs_1795982219.mp4",
-          "quality": "SD",
-          "status": "stable",
-          "recommended": true,
-          "useProxy": false,
-          "delaySeconds": null,
-          "headers": {}
-        },
-        {
-          "name": "Server 2",
-          "url": "https://s3.us-east-1.wasabisys.com/media.sportits.com/users/BWJxboqNegwO/2SpjazgaPxVuMpl_1795912269.mp4",
-          "quality": "SD",
-          "status": "stable",
-          "recommended": false,
-          "useProxy": false,
-          "delaySeconds": null,
-          "headers": {}
-        }
-      ]
-    },
-    {
-      "id": 1796525323428,
-      "title": "Full match highlights",
-      "home": "BTF",
-      "away": "MC",
-      "length": "00:03",
-      "playedAt": "2026-12-05",
-      "season": "2026/27",
-      "servers": [
-        {
-          "name": "Server 1",
-          "url": "https://s3.us-east-1.wasabisys.com/media.sportits.com/users/BWJxboqNegwO/JB7sPrJvjE7aPE8_1796516915.mp4",
-          "quality": "SD",
-          "status": "stable",
-          "recommended": true,
-          "useProxy": false,
-          "delaySeconds": null,
-          "headers": {}
-        }
-      ]
-    }
-  ],
+  "highlights": [],
   "movies": [
     {
       "id": 1791265368291,
