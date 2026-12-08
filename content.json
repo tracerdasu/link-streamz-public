@@ -428,7 +428,21 @@
       "away": "MC",
       "status": "upcoming",
       "kickoff": "2026-12-08T20:00:00.000Z",
-      "servers": []
+      "servers": [
+        {
+          "name": "Server 1",
+          "url": "https://11.ftlly.com:443/espn/mono.m3u8?token=e790cd52b1e97306c6913e7702a45a6be37d8712-3a-1796775915-1796757915",
+          "quality": "SD",
+          "status": "stable",
+          "recommended": true,
+          "useProxy": false,
+          "delaySeconds": null,
+          "headers": {
+            "Referer": "https://tvf90.com",
+            "Origin": "https://tvf90.com"
+          }
+        }
+      ]
     }
   ],
   "highlights": [],
