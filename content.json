@@ -1279,6 +1279,23 @@
           "headers": {}
         }
       ]
+    },
+    {
+      "id": 1797019312325,
+      "title": "Drishiam 3",
+      "genre": "THRILLER",
+      "year": 2026,
+      "vj": "VJ Ulio",
+      "translated": true,
+      "thumb": "https://media.themoviedb.org/t/p/w300_and_h450_face/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
+      "timeLimited": {
+        "startAt": "2026-12-12T00:00:00+03:00",
+        "durationHours": 168,
+        "allowDownload": true
+      },
+      "duration": "1:00:00",
+      "videoUrl": "",
+      "servers": []
     }
   ],
   "series": [
